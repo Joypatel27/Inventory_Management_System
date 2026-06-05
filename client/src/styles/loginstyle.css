@@ -1,0 +1,29 @@
+.bg-grid-fade {
+  position: fixed;
+  inset: 0;
+  background: #f3f4f6;
+  overflow: hidden;
+  z-index: 0; /* 🔥 ADD THIS */
+}
+
+/* Grid */
+.bg-grid-fade::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(#dbdee3 1px, transparent 1px),
+    linear-gradient(90deg, #dadee3 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.5;
+  z-index: 0;
+}
+
+/* Fade */
+.bg-grid-fade::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 40%, #ffffff 85%);
+  z-index: 1;
+}
