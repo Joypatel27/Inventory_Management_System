@@ -3,7 +3,7 @@ import SignUp from "./pages/SignUp";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import Inventory from "./pages/Inventory";
-import Asset from "./pages/Asset";
+// import Asset from "./pages/Asset";
 import Tickets from "./pages/Tickets";
 import User from "./pages/User";
 import ClientAssets from "./pages/ClientAssets";
@@ -37,7 +37,6 @@ function App() {
               <Route path="dashboard" element={<Dashboard />} />
               <Route path="tickets" element={<Tickets />} />
               <Route path="profile" element={<Profile />} />
-              <Route path="assets" element={<Asset />} />
 
               <Route element={<ProtectedRoute allowedRoles={["Admin", "Support Engineer"]} />}>
                 <Route path="inventory" element={<Inventory />} />
